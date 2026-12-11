@@ -1,0 +1,12 @@
+{
+  "records_read": 344,
+  "duplicates_removed": 0,
+  "records_rejected": 2,
+  "records_written": 342,
+  "summary_rows_written": 5,
+  "database_loaded": true,
+  "elapsed_seconds": 0.4337,
+  "rejection_reasons": {
+    "missing_body_mass": 2
+  }
+}

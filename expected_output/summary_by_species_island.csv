@@ -1,0 +1,6 @@
+species,island,penguin_count,avg_body_mass_kg,avg_flipper_length_mm,avg_bill_length_mm
+Adelie,Biscoe,44,3.71,188.8,39.0
+Adelie,Dream,56,3.688,189.7,38.5
+Adelie,Torgersen,51,3.706,191.2,39.0
+Chinstrap,Dream,68,3.733,195.8,48.8
+Gentoo,Biscoe,123,5.076,217.2,47.5

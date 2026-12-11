@@ -1,0 +1,34 @@
+exit=0
+etl-1       | 2026-12-09 23:02:28,760 INFO Wrote output files to /app/output
+etl-1       | 2026-12-09 23:02:29,174 INFO Loaded tables penguins_clean and penguin_summary into the database
+etl-1       | 2026-12-09 23:02:29,181 INFO Run metrics: {"records_read": 344, "duplicates_removed": 0, "records_rejected": 2, "records_written": 342, "summary_rows_written": 5, "database_loaded": true, "elapsed_seconds": 0.4337, "rejection_reasons": {"missing_body_mass": 2}}
+etl-1 exited with code 0
+ Container penguins-etl-etl-1 Stopping 
+ Container penguins-etl-etl-1 Stopped 
+
+  species  |  island   | penguin_count | avg_body_mass_kg | avg_flipper_length_mm | avg_bill_length_mm 
+-----------+-----------+---------------+------------------+-----------------------+--------------------
+ Adelie    | Biscoe    |            44 |             3.71 |                 188.8 |                 39
+ Adelie    | Dream     |            56 |            3.688 |                 189.7 |               38.5
+ Adelie    | Torgersen |            51 |            3.706 |                 191.2 |                 39
+ Chinstrap | Dream     |            68 |            3.733 |                 195.8 |               48.8
+ Gentoo    | Biscoe    |           123 |            5.076 |                 217.2 |               47.5
+(5 rows)
+
+ count 
+-------
+   342
+(1 row)
+
+{
+  "records_read": 344,
+  "duplicates_removed": 0,
+  "records_rejected": 2,
+  "records_written": 342,
+  "summary_rows_written": 5,
+  "database_loaded": true,
+  "elapsed_seconds": 0.4337,
+  "rejection_reasons": {
+    "missing_body_mass": 2
+  }
+}
