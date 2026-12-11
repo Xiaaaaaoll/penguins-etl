@@ -168,7 +168,7 @@ It shows 5 summary rows and 342 clean rows in PostgreSQL.
 
 ### 3. Published image on GitHub Container Registry (+5)
 `.github/workflows/publish.yml` builds the image, runs the tests inside it, and pushes it
-(for amd64 and arm64) to `ghcr.io/<owner>/<repo>` whenever a version tag is pushed:
+(for amd64 and arm64) to `ghcr.io/xiaaaaaoll/penguins-etl` whenever a version tag is pushed:
 
 ```bash
 git tag v1.0.0
@@ -182,14 +182,14 @@ After the workflow finishes, set the package visibility to **Public** (GitHub â†
 Then anyone can run it without building:
 
 ```bash
-docker run --rm -v "$(pwd)/output:/app/output" ghcr.io/<github-username>/penguins-etl:1.0.0
+docker run --rm -v "$(pwd)/output:/app/output" ghcr.io/xiaaaaaoll/penguins-etl:1.0.0
 ```
 
 ### 4. Cloud execution (optional; the extra-credit total is capped at 15)
 On an EC2 instance with Docker installed:
 
 ```bash
-docker run --rm -v "$HOME/output:/app/output" ghcr.io/<github-username>/penguins-etl:1.0.0 && cat ~/output/run_metrics.json
+docker run --rm -v "$HOME/output:/app/output" ghcr.io/xiaaaaaoll/penguins-etl:1.0.0 && cat ~/output/run_metrics.json
 ```
 
 ## Project layout
